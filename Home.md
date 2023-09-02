@@ -20,7 +20,12 @@ The Workshop has the content below, and this wiki has been written for more deta
 ---
 
 ### Table Of Contents
-> Currently every explanation is in Korean, not has been planned to translate in English.
+> Currently every explanation is in Korean, not has been planned to translate in English. <br>
+> This Wiki is written with the versions below. <br>
+![Swift 5.7.1 +](https://img.shields.io/badge/swift-5.7.1+-orange?logo=swift)
+![Deploy iOS 16.2](https://img.shields.io/badge/iOS-16.2-blue)
+![Xcode 14.2](https://img.shields.io/badge/Xcode-14.2-blue?logo=xcode)
+![TCA](https://img.shields.io/badge/TCA-1.0.0-blue)
 
 - [The Composable Architecture 소개](https://github.com/ValseLee/TCA_Workshop/wiki/%EC%95%84%ED%82%A4%ED%85%8D%EC%B3%90%EC%99%80-The-Composable-Architecture)
 - [어플리케이션을 제어하는 핵심 '상태와 액션, 리듀서' 소개](https://github.com/ValseLee/TCA_Workshop/wiki/2.-TCA%EC%9D%98-%EA%B8%B0%EB%B3%B8-%EA%B0%9C%EB%85%90)
