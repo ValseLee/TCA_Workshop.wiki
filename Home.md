@@ -22,7 +22,8 @@ The Workshop has the content below, and this wiki has been written for more deta
 ### Table Of Contents
 > Currently every explanation is in Korean, not has been planned to translate in English. <br>
 > This Wiki is written with the versions below. <br>
-![Swift 5.7.1 +](https://img.shields.io/badge/swift-5.7.1+-orange?logo=swift)
+
+![Swift 5.7.1 +](https://img.shields.io/badge/Swift-5.7.1+-orange?logo=swift)
 ![Deploy iOS 16.2](https://img.shields.io/badge/iOS-16.2-blue)
 ![Xcode 14.2](https://img.shields.io/badge/Xcode-14.2-blue?logo=xcode)
 ![TCA](https://img.shields.io/badge/TCA-1.0.0-blue)
