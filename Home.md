@@ -23,6 +23,6 @@ The Workshop has the content below, and this wiki has been written for more deta
 > Currently every explanation is in Korean, not has been planned to translate in English.
 
 - [The Composable Architecture 소개](https://github.com/ValseLee/TCA_Workshop/wiki/%EC%95%84%ED%82%A4%ED%85%8D%EC%B3%90%EC%99%80-The-Composable-Architecture)
-- 어플리케이션을 제어하는 핵심 '상태와 액션, 리듀서' 소개
+- [어플리케이션을 제어하는 핵심 '상태와 액션, 리듀서' 소개](https://github.com/ValseLee/TCA_Workshop/wiki/2.-TCA%EC%9D%98-%EA%B8%B0%EB%B3%B8-%EA%B0%9C%EB%85%90)
 - 간단한 테스트 코드 소개
 - 예시 프로젝트의 코드 구조 소개
